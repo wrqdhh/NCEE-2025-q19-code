@@ -1,0 +1,19 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.out
+*.gch
+
+# 构建目录
+build/
+bin/
+.vs/
+.vscode/
+cmake-build-*/
+
+# 编辑器 / 系统
+*.user
+*.suo
+.DS_Store
+Thumbs.db
